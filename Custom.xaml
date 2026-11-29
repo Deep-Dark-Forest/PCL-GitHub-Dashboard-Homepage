@@ -52,7 +52,7 @@
                        Margin="0,0,0,8"/>
             <WrapPanel>
                 <GroupBox Header="Bug" Content="89" />
-                <GroupBox Header="优化" Content="67" />
+                <GroupBox Header="优化" Content="68" />
                 <GroupBox Header="新功能" Content="60" />
             </WrapPanel>
         </StackPanel>
@@ -70,7 +70,7 @@
                 <GroupBox Header="新提交" Content="0" />
                 <GroupBox Header="暂无计划" Content="19" />
                 <GroupBox Header="第三方" Content="4" />
-                <GroupBox Header="等待提交者" Content="0" />
+                <GroupBox Header="等待提交者" Content="1" />
                 <GroupBox Header="需要社区帮助" Content="1" />
                 <GroupBox Header="需要社区复现" Content="1" />
             </WrapPanel>
@@ -131,7 +131,7 @@
                        Margin="0,0,0,8"/>
             <WrapPanel>
                 <GroupBox Header="Bug" Content="3932" />
-                <GroupBox Header="优化" Content="1593" />
+                <GroupBox Header="优化" Content="1595" />
                 <GroupBox Header="新功能" Content="1000" />
             </WrapPanel>
         </StackPanel>
@@ -142,7 +142,7 @@
             <WrapPanel>
                 <GroupBox Header="第三方" Content="227" />
                 <GroupBox Header="暂无计划" Content="132" />
-                <GroupBox Header="等待提交者" Content="172" />
+                <GroupBox Header="等待提交者" Content="173" />
                 <GroupBox Header="需要社区帮助" Content="18" />
                 <GroupBox Header="需要社区复现" Content="60" />
             </WrapPanel>
@@ -185,7 +185,7 @@
                        Margin="0,0,0,8"/>
             <WrapPanel>
                 <GroupBox Header="Bug" Content="3843" />
-                <GroupBox Header="优化" Content="1526" />
+                <GroupBox Header="优化" Content="1527" />
                 <GroupBox Header="新功能" Content="940" />
             </WrapPanel>
         </StackPanel>
@@ -203,7 +203,7 @@
                        Margin="0,0,0,8"/>
             <WrapPanel>
                 <GroupBox Header="拒绝 / 放弃" Content="543" />
-                <GroupBox Header="重复" Content="1989" />
+                <GroupBox Header="重复" Content="1990" />
                 <GroupBox Header="忽略" Content="2047" />
             </WrapPanel>
         </StackPanel>
