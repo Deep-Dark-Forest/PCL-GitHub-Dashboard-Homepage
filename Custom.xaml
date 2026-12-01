@@ -130,9 +130,9 @@
                        Foreground="{DynamicResource ColorBrush1}" 
                        Margin="0,0,0,8"/>
             <WrapPanel>
-                <GroupBox Header="Bug" Content="3933" />
+                <GroupBox Header="Bug" Content="3932" />
                 <GroupBox Header="优化" Content="1595" />
-                <GroupBox Header="新功能" Content="1001" />
+                <GroupBox Header="新功能" Content="1002" />
             </WrapPanel>
         </StackPanel>
         <StackPanel>
@@ -143,7 +143,7 @@
                 <GroupBox Header="第三方" Content="227" />
                 <GroupBox Header="暂无计划" Content="132" />
                 <GroupBox Header="等待提交者" Content="173" />
-                <GroupBox Header="需要社区帮助" Content="18" />
+                <GroupBox Header="需要社区帮助" Content="17" />
                 <GroupBox Header="需要社区复现" Content="60" />
             </WrapPanel>
         </StackPanel>
@@ -184,9 +184,9 @@
                        Foreground="{DynamicResource ColorBrush1}" 
                        Margin="0,0,0,8"/>
             <WrapPanel>
-                <GroupBox Header="Bug" Content="3845" />
+                <GroupBox Header="Bug" Content="3844" />
                 <GroupBox Header="优化" Content="1526" />
-                <GroupBox Header="新功能" Content="941" />
+                <GroupBox Header="新功能" Content="942" />
             </WrapPanel>
         </StackPanel>
         <StackPanel Margin="0,0,0,15">
@@ -194,7 +194,7 @@
                        Foreground="{DynamicResource ColorBrush1}" 
                        Margin="0,0,0,8"/>
             <WrapPanel>
-                <GroupBox Header="完成" Content="1153" />
+                <GroupBox Header="完成" Content="1154" />
             </WrapPanel>
         </StackPanel>
         <StackPanel Margin="0,0,0,15">
@@ -212,7 +212,7 @@
                        Foreground="{DynamicResource ColorBrush1}" 
                        Margin="0,0,0,8"/>
             <WrapPanel>
-                <GroupBox Header="需要社区帮助" Content="17" />
+                <GroupBox Header="需要社区帮助" Content="16" />
                 <GroupBox Header="需要社区复现" Content="59" />
                 <GroupBox Header="第三方" Content="223" />
                 <GroupBox Header="暂无计划" Content="113" />
