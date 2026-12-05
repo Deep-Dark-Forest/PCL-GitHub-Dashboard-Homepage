@@ -51,7 +51,7 @@
                        Foreground="{DynamicResource ColorBrush1}" 
                        Margin="0,0,0,8"/>
             <WrapPanel>
-                <GroupBox Header="Bug" Content="88" />
+                <GroupBox Header="Bug" Content="89" />
                 <GroupBox Header="优化" Content="69" />
                 <GroupBox Header="新功能" Content="60" />
             </WrapPanel>
@@ -62,7 +62,7 @@
                        Margin="0,0,0,8"/>
             <WrapPanel>
                 <GroupBox Header="处理中" Content="117" />
-                <GroupBox Header="等待确认" Content="0" />
+                <GroupBox Header="等待确认" Content="1" />
                 <GroupBox Header="可合并" Content="2" />
                 <GroupBox Header="社区处理中" Content="0" />
                 <GroupBox Header="受阻碍" Content="20" />
@@ -130,8 +130,8 @@
                        Foreground="{DynamicResource ColorBrush1}" 
                        Margin="0,0,0,8"/>
             <WrapPanel>
-                <GroupBox Header="Bug" Content="3934" />
-                <GroupBox Header="优化" Content="1598" />
+                <GroupBox Header="Bug" Content="3935" />
+                <GroupBox Header="优化" Content="1599" />
                 <GroupBox Header="新功能" Content="1002" />
             </WrapPanel>
         </StackPanel>
@@ -185,7 +185,7 @@
                        Margin="0,0,0,8"/>
             <WrapPanel>
                 <GroupBox Header="Bug" Content="3846" />
-                <GroupBox Header="优化" Content="1529" />
+                <GroupBox Header="优化" Content="1530" />
                 <GroupBox Header="新功能" Content="942" />
             </WrapPanel>
         </StackPanel>
@@ -204,7 +204,7 @@
             <WrapPanel>
                 <GroupBox Header="拒绝 / 放弃" Content="543" />
                 <GroupBox Header="重复" Content="1991" />
-                <GroupBox Header="忽略" Content="2050" />
+                <GroupBox Header="忽略" Content="2051" />
             </WrapPanel>
         </StackPanel>
         <StackPanel>
