@@ -171,7 +171,7 @@
             <WrapPanel>
                 <GroupBox Header="暂无计划" Content="9" />
                 <GroupBox Header="第三方" Content="3" />
-                <GroupBox Header="等待提交者" Content="7" />
+                <GroupBox Header="等待提交者" Content="6" />
             </WrapPanel>
         </StackPanel>
     </StackPanel>
@@ -249,7 +249,7 @@
             <WrapPanel>
                 <GroupBox Header="已关闭未合并" Content="228" />
                 <GroupBox Header="拒绝 / 放弃" Content="12" />
-                <GroupBox Header="忽略" Content="138" />
+                <GroupBox Header="忽略" Content="139" />
                 <GroupBox Header="重复" Content="8" />
             </WrapPanel>
         </StackPanel>
@@ -260,7 +260,7 @@
             <WrapPanel>
                 <GroupBox Header="第三方" Content="3" />
                 <GroupBox Header="暂无计划" Content="8" />
-                <GroupBox Header="等待提交者" Content="7" />
+                <GroupBox Header="等待提交者" Content="6" />
             </WrapPanel>
         </StackPanel>
     </StackPanel>
