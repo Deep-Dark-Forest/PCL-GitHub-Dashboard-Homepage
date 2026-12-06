@@ -130,7 +130,7 @@
                        Foreground="{DynamicResource ColorBrush1}" 
                        Margin="0,0,0,8"/>
             <WrapPanel>
-                <GroupBox Header="Bug" Content="3935" />
+                <GroupBox Header="Bug" Content="3936" />
                 <GroupBox Header="优化" Content="1599" />
                 <GroupBox Header="新功能" Content="1002" />
             </WrapPanel>
@@ -184,7 +184,7 @@
                        Foreground="{DynamicResource ColorBrush1}" 
                        Margin="0,0,0,8"/>
             <WrapPanel>
-                <GroupBox Header="Bug" Content="3847" />
+                <GroupBox Header="Bug" Content="3848" />
                 <GroupBox Header="优化" Content="1531" />
                 <GroupBox Header="新功能" Content="942" />
             </WrapPanel>
@@ -204,7 +204,7 @@
             <WrapPanel>
                 <GroupBox Header="拒绝 / 放弃" Content="543" />
                 <GroupBox Header="重复" Content="1991" />
-                <GroupBox Header="忽略" Content="2052" />
+                <GroupBox Header="忽略" Content="2053" />
             </WrapPanel>
         </StackPanel>
         <StackPanel>
