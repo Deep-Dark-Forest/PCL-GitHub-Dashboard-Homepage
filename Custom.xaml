@@ -131,7 +131,7 @@
                        Margin="0,0,0,8"/>
             <WrapPanel>
                 <GroupBox Header="Bug" Content="3938" />
-                <GroupBox Header="优化" Content="1600" />
+                <GroupBox Header="优化" Content="1601" />
                 <GroupBox Header="新功能" Content="1003" />
             </WrapPanel>
         </StackPanel>
@@ -185,7 +185,7 @@
                        Margin="0,0,0,8"/>
             <WrapPanel>
                 <GroupBox Header="Bug" Content="3849" />
-                <GroupBox Header="优化" Content="1533" />
+                <GroupBox Header="优化" Content="1534" />
                 <GroupBox Header="新功能" Content="943" />
             </WrapPanel>
         </StackPanel>
@@ -203,7 +203,7 @@
                        Margin="0,0,0,8"/>
             <WrapPanel>
                 <GroupBox Header="拒绝 / 放弃" Content="543" />
-                <GroupBox Header="重复" Content="1993" />
+                <GroupBox Header="重复" Content="1994" />
                 <GroupBox Header="忽略" Content="2054" />
             </WrapPanel>
         </StackPanel>
