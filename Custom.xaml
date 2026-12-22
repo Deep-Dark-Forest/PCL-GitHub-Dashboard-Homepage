@@ -87,7 +87,7 @@
             <WrapPanel>
                 <GroupBox Header="优化" Content="18" />
                 <GroupBox Header="新功能" Content="18" />
-                <GroupBox Header="Bug" Content="34" />
+                <GroupBox Header="Bug" Content="36" />
             </WrapPanel>
         </StackPanel>
         <StackPanel>
@@ -101,7 +101,7 @@
                 <GroupBox Header="社区处理中" Content="1" />
                 <GroupBox Header="第三方" Content="0" />
                 <GroupBox Header="等待提交者" Content="0" />
-                <GroupBox Header="等待确认" Content="0" />
+                <GroupBox Header="等待确认" Content="2" />
             </WrapPanel>
         </StackPanel>
     </StackPanel>
@@ -132,7 +132,7 @@
             <WrapPanel>
                 <GroupBox Header="Bug" Content="3949" />
                 <GroupBox Header="优化" Content="1607" />
-                <GroupBox Header="新功能" Content="1006" />
+                <GroupBox Header="新功能" Content="1007" />
             </WrapPanel>
         </StackPanel>
         <StackPanel>
@@ -161,7 +161,7 @@
             <WrapPanel>
                 <GroupBox Header="优化" Content="181" />
                 <GroupBox Header="新功能" Content="68" />
-                <GroupBox Header="Bug" Content="211" />
+                <GroupBox Header="Bug" Content="213" />
             </WrapPanel>
         </StackPanel>
         <StackPanel>
@@ -186,7 +186,7 @@
             <WrapPanel>
                 <GroupBox Header="Bug" Content="3863" />
                 <GroupBox Header="优化" Content="1543" />
-                <GroupBox Header="新功能" Content="947" />
+                <GroupBox Header="新功能" Content="948" />
             </WrapPanel>
         </StackPanel>
         <StackPanel Margin="0,0,0,15">
@@ -204,7 +204,7 @@
             <WrapPanel>
                 <GroupBox Header="拒绝 / 放弃" Content="543" />
                 <GroupBox Header="重复" Content="2002" />
-                <GroupBox Header="忽略" Content="2058" />
+                <GroupBox Header="忽略" Content="2059" />
             </WrapPanel>
         </StackPanel>
         <StackPanel>
