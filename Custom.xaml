@@ -35,7 +35,7 @@
         <StackPanel>
             <WrapPanel>
                 <GroupBox Header="优先级低" Content="76" />
-                <GroupBox Header="优先级中" Content="40" />
+                <GroupBox Header="优先级中" Content="39" />
                 <GroupBox Header="优先级高" Content="3" />
                 <GroupBox Header="优先级极高" Content="0" />
                 <GroupBox Header="小更改" Content="0" />
@@ -51,9 +51,9 @@
                        Foreground="{DynamicResource ColorBrush1}" 
                        Margin="0,0,0,8"/>
             <WrapPanel>
-                <GroupBox Header="Bug" Content="87" />
+                <GroupBox Header="Bug" Content="88" />
                 <GroupBox Header="优化" Content="64" />
-                <GroupBox Header="新功能" Content="58" />
+                <GroupBox Header="新功能" Content="56" />
             </WrapPanel>
         </StackPanel>
         <StackPanel>
@@ -61,12 +61,12 @@
                        Foreground="{DynamicResource ColorBrush1}" 
                        Margin="0,0,0,8"/>
             <WrapPanel>
-                <GroupBox Header="处理中" Content="112" />
-                <GroupBox Header="等待确认" Content="1" />
+                <GroupBox Header="处理中" Content="111" />
+                <GroupBox Header="等待确认" Content="2" />
                 <GroupBox Header="可合并" Content="2" />
                 <GroupBox Header="社区处理中" Content="0" />
                 <GroupBox Header="受阻碍" Content="18" />
-                <GroupBox Header="投票中" Content="54" />
+                <GroupBox Header="投票中" Content="53" />
                 <GroupBox Header="新提交" Content="0" />
                 <GroupBox Header="暂无计划" Content="19" />
                 <GroupBox Header="第三方" Content="4" />
@@ -130,7 +130,7 @@
                        Foreground="{DynamicResource ColorBrush1}" 
                        Margin="0,0,0,8"/>
             <WrapPanel>
-                <GroupBox Header="Bug" Content="3950" />
+                <GroupBox Header="Bug" Content="3951" />
                 <GroupBox Header="优化" Content="1607" />
                 <GroupBox Header="新功能" Content="1007" />
             </WrapPanel>
@@ -186,7 +186,7 @@
             <WrapPanel>
                 <GroupBox Header="Bug" Content="3863" />
                 <GroupBox Header="优化" Content="1543" />
-                <GroupBox Header="新功能" Content="949" />
+                <GroupBox Header="新功能" Content="951" />
             </WrapPanel>
         </StackPanel>
         <StackPanel Margin="0,0,0,15">
@@ -194,7 +194,7 @@
                        Foreground="{DynamicResource ColorBrush1}" 
                        Margin="0,0,0,8"/>
             <WrapPanel>
-                <GroupBox Header="完成" Content="1171" />
+                <GroupBox Header="完成" Content="1173" />
             </WrapPanel>
         </StackPanel>
         <StackPanel Margin="0,0,0,15">
