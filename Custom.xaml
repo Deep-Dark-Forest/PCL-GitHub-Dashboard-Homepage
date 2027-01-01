@@ -51,8 +51,8 @@
                        Foreground="{DynamicResource ColorBrush1}" 
                        Margin="0,0,0,8"/>
             <WrapPanel>
-                <GroupBox Header="Bug" Content="89" />
-                <GroupBox Header="优化" Content="58" />
+                <GroupBox Header="Bug" Content="90" />
+                <GroupBox Header="优化" Content="59" />
                 <GroupBox Header="新功能" Content="54" />
             </WrapPanel>
         </StackPanel>
@@ -67,7 +67,7 @@
                 <GroupBox Header="社区处理中" Content="0" />
                 <GroupBox Header="受阻碍" Content="15" />
                 <GroupBox Header="投票中" Content="48" />
-                <GroupBox Header="新提交" Content="2" />
+                <GroupBox Header="新提交" Content="4" />
                 <GroupBox Header="暂无计划" Content="19" />
                 <GroupBox Header="第三方" Content="4" />
                 <GroupBox Header="等待提交者" Content="0" />
@@ -130,8 +130,8 @@
                        Foreground="{DynamicResource ColorBrush1}" 
                        Margin="0,0,0,8"/>
             <WrapPanel>
-                <GroupBox Header="Bug" Content="3959" />
-                <GroupBox Header="优化" Content="1611" />
+                <GroupBox Header="Bug" Content="3961" />
+                <GroupBox Header="优化" Content="1612" />
                 <GroupBox Header="新功能" Content="1009" />
             </WrapPanel>
         </StackPanel>
@@ -184,7 +184,7 @@
                        Foreground="{DynamicResource ColorBrush1}" 
                        Margin="0,0,0,8"/>
             <WrapPanel>
-                <GroupBox Header="Bug" Content="3870" />
+                <GroupBox Header="Bug" Content="3871" />
                 <GroupBox Header="优化" Content="1553" />
                 <GroupBox Header="新功能" Content="955" />
             </WrapPanel>
@@ -204,7 +204,7 @@
             <WrapPanel>
                 <GroupBox Header="拒绝 / 放弃" Content="543" />
                 <GroupBox Header="重复" Content="2005" />
-                <GroupBox Header="忽略" Content="2063" />
+                <GroupBox Header="忽略" Content="2064" />
             </WrapPanel>
         </StackPanel>
         <StackPanel>
